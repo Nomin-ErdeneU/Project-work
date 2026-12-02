@@ -71,11 +71,11 @@ Learner → C# web interface → stored procedures → SQL Server tables
 
 | Word | Errors | Overdue | Difficulty | Newness | Priority |
 | --- | --- | --- | --- | --- | --- |
-| although | 0.75 | 1.00 | 0.80 | 0.20 | **0.78** |
-| borrow | 0.50 | 0.50 | 0.60 | 0.33 | **0.50** |
-| apple | 0.00 | 0.19 | 0.20 | 0.17 | **0.11** |
+| ambiguous | 0.75 | 1.00 | 0.80 | 0.20 | **0.78** |
+| corroborate | 0.50 | 0.50 | 0.60 | 0.33 | **0.50** |
+| discrepancy | 0.00 | 0.19 | 0.20 | 0.17 | **0.11** |
 
-**Highest priority comes first:** although, then borrow, then apple
+**Highest priority comes first:** ambiguous, then corroborate, then discrepancy
 
 ---
 
